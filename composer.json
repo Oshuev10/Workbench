@@ -1,0 +1,13 @@
+{
+    "name": "danil/students-app",
+    "description": "Учёт студентов и групп с расчётом средних баллов",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
